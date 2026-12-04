@@ -1,0 +1,23 @@
+Medusa v2.3 [http://www.foofus.net] (C) JoMo-Kun / Foofus Networks <jmk@foofus.net>
+
+GENERAL: Parallel Hosts: 1 Parallel Logins: 1
+GENERAL: Total Hosts: 1
+GENERAL: Total Users: 4
+GENERAL: Total Passwords: 1
+GENERAL: smbnt.mod: Server requested ENCRYPTED password without security signatures.
+GENERAL: smbnt.mod: Server machine name:
+GENERAL: smbnt.mod: Server primary domain: WORKGROUP
+2026-12-03 20:07:49 ACCOUNT CHECK: [smbnt] Host: 192.168.56.103 (1 of 1, 0 complete) User: ftp (1 of 4, 0 complete) Password: 123456 (1 of 1 complete)
+GENERAL: smbnt.mod: Server requested ENCRYPTED password without security signatures.
+GENERAL: smbnt.mod: Server machine name:
+GENERAL: smbnt.mod: Server primary domain: WORKGROUP
+2026-12-03 20:07:49 ACCOUNT CHECK: [smbnt] Host: 192.168.56.103 (1 of 1, 0 complete) User: msfadmin (2 of 4, 1 complete) Password: 123456 (1 of 1 complete)
+GENERAL: smbnt.mod: Server requested ENCRYPTED password without security signatures.
+GENERAL: smbnt.mod: Server machine name:
+GENERAL: smbnt.mod: Server primary domain: WORKGROUP
+2026-12-03 20:07:49 ACCOUNT CHECK: [smbnt] Host: 192.168.56.103 (1 of 1, 0 complete) User: user (3 of 4, 2 complete) Password: 123456 (1 of 1 complete)
+GENERAL: smbnt.mod: Server requested ENCRYPTED password without security signatures.
+GENERAL: smbnt.mod: Server machine name:
+GENERAL: smbnt.mod: Server primary domain: WORKGROUP
+2026-12-03 20:07:49 ACCOUNT CHECK: [smbnt] Host: 192.168.56.103 (1 of 1, 0 complete) User: games (4 of 4, 3 complete) Password: 123456 (1 of 1 complete)
+GENERAL: Medusa has finished.

@@ -1,0 +1,4 @@
+ftp
+msfadmin
+user
+games

@@ -1,0 +1,56 @@
+DVWA BRUTE FORCE SOURCE CODE ANALYSIS
+Date: 2026-12-03
+Target: 192.168.56.103
+Application: DVWA 1.0.7
+Security Level: HIGH
+
+SOURCE CODE OBSERVATIONS
+
+1. Authentication input:
+- Username received through $_GET['username'].
+- Password received through $_GET['password'].
+- The form uses GET.
+
+2. Input handling:
+- stripslashes() is applied.
+- mysql_real_escape_string() is applied.
+- Legacy mysql_* database API is used.
+
+3. Password handling:
+- Password is hashed using MD5.
+- No password salt is visible in the analyzed code.
+
+4. Database query:
+- Authentication uses a SELECT query against the users table.
+- User and password hash are compared.
+
+5. Failed authentication:
+- sleep(3) is executed after failed authentication.
+- A generic error message is displayed.
+- No account lockout or attempt counter is visible in this code.
+
+6. Output handling:
+- Username is inserted into HTML without visible HTML escaping.
+- Avatar value is inserted into an HTML image attribute without visible attribute escaping.
+
+SECURITY FINDINGS
+
+HIGH:
+- Credentials transmitted through GET parameters.
+- MD5 is unsuitable for modern password storage.
+- No visible account lockout or progressive rate limiting.
+- Legacy mysql_* API.
+
+MEDIUM:
+- Fixed three-second delay slows invalid attempts but does not prevent repeated attempts.
+- HTML output is not visibly escaped in the analyzed code.
+
+LIMITATIONS:
+- Analysis covers only the supplied DVWA HIGH-level PHP source.
+- Absence of a control in this snippet does not prove absence elsewhere.
+- No claim of successful exploitation is made.
+
+ASSESSMENT STATUS:
+Source code inspection completed.
+Repeated-attempt protection assessment: limited protection confirmed.
+Authorized isolated laboratory only.

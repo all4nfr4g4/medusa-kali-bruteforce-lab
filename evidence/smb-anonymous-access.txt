@@ -1,0 +1,28 @@
+SMB ANONYMOUS ACCESS ASSESSMENT
+Date: 2026-12-03
+Target: 192.168.56.103
+
+[SHARE: tmp]
+Command: smbclient //192.168.56.103/tmp -N
+Result: Anonymous login successful
+Directory listing: SUCCESS
+Directory: \\192.168.56.103\tmp
+
+Observed entries:
+- .ICE-unix
+- .X11-unix
+- .X0-lock
+- 4463.jsvc_up
+
+[SHARE: opt]
+Command: smbclient //192.168.56.103/opt -N
+Result: Anonymous login successful
+Tree connect: DENIED
+Error: NT_STATUS_ACCESS_DENIED
+
+CONCLUSION:
+Anonymous users can list the tmp share.
+Anonymous users cannot access the opt share.
+Different access permissions were observed between shares.
+
+Scope: Authorized isolated laboratory.

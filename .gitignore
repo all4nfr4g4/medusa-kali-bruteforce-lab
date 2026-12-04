@@ -1,0 +1,22 @@
+# Sessões e credenciais
+*.har
+*.pcap
+*.pcapng
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials/
+
+# Arquivos temporários
+*.tmp
+*.bak
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

@@ -1,0 +1,27 @@
+# Nmap 7.99 scan initiated Thu Dec  3 20:09:50 2026 as: /usr/lib/nmap/nmap --privileged -p 139,445 --script smb-protocols,smb-security-mode,smb-os-discovery -oN evidence/scans/smb-security-2026-12-03.txt 192.168.56.103
+Nmap scan report for 192.168.56.103
+Host is up (0.00039s latency).
+
+PORT    STATE SERVICE
+139/tcp open  netbios-ssn
+445/tcp open  microsoft-ds
+MAC Address: 08:00:27:19:AC:3B (Oracle VirtualBox virtual NIC)
+
+Host script results:
+| smb-protocols:
+|   dialects:
+|_    NT LM 0.12 (SMBv1) [dangerous, but default]
+| smb-os-discovery:
+|   OS: Unix (Samba 3.0.20-Debian)
+|   Computer name: metasploitable
+|   NetBIOS computer name:
+|   Domain name: localdomain
+|   FQDN: metasploitable.localdomain
+|_  System time: 2026-12-03T12:53:55-05:00
+| smb-security-mode:
+|   account_used: guest
+|   authentication_level: user
+|   challenge_response: supported
+|_  message_signing: disabled (dangerous, but default)
+
+# Nmap done at Thu Dec  3 20:09:50 2026 -- 1 IP address (1 host up) scanned in 0.14 seconds
